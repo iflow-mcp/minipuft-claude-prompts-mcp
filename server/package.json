@@ -1,5 +1,5 @@
 {
-  "name": "claude-prompts",
+  "name": "@iflow-mcp/minipuft-claude-prompts",
   "version": "1.7.0",
   "description": "Claude Custom Prompts MCP Server",
   "author": "minipuft",
@@ -7,7 +7,7 @@
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "claude-prompts": "./dist/index.js"
+    "iflow-mcp_minipuft-claude-prompts": "./dist/index.js"
   },
   "types": "dist/index.d.ts",
   "exports": {
